@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1795880288 source:d:\tugas\semester3\struktur data\tubes\pajak.cpp
+	"pajak.h"
+
+1795880271 d:\tugas\semester3\struktur data\tubes\pajak.h
+	<iostream>
+	<string>
+
+1795880616 source:d:\tugas\semester3\struktur data\tubes\main.cpp
+	"pajak.h"
+
